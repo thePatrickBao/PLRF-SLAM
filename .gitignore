@@ -1,0 +1,15 @@
+build/
+lib/
+*.so
+*.o
+*.onnx
+*.log
+Vocabulary/ORBvoc.txt
+Vocabulary/ORBvoc.bin
+CameraTrajectory*.txt
+KeyFrameTrajectory*.txt
+tools/bin_vocabulary
+Examples*/**
+!Examples*/**/
+!Examples*/**/*.*
+TrackTimes*.txt
