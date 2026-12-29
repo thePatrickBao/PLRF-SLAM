@@ -11,17 +11,6 @@ Motion blur reduces the number of features that ORB-SLAM3 can track. Instead of 
 
 PLR also supports stereo input. PLRF requires RGB-D input.
 
-## Code structure
-
-| File | Purpose |
-|---|---|
-| `LoFTRMatcher.h/.cc` | LoFTR inference with ONNX Runtime |
-| `AnchorManager.h/.cc` | Cache of recent keyframes used as anchors |
-| `RescueModule.h/.cc` | Rescue module |
-| `Tracking.h/.cc`, `Frame.h/.cc` | Modified ORB-SLAM3 files that trigger and apply the rescue |
-
-Headers are in `include/`, sources are in `src/`.
-
 ## Requirements
 
 Tested on Ubuntu 20.04 with an Intel Core i7-9750H and an NVIDIA GeForce GTX 1650 Max-Q.
